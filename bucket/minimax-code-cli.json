@@ -1,5 +1,5 @@
 {
-    "version": "0.8.7",
+    "version": "0.8.8",
     "description": "MiniMax Code CLI (mcode): MiniMax's open-source terminal coding agent; installs from the npm package @minimax-ai/code and shares the ~/.minimax data root with the MiniMax Code desktop app",
     "homepage": "https://github.com/MiniMax-AI/minimax-code",
     "license": "MIT",
@@ -15,8 +15,8 @@
         "所有文件都在 Scoop 自己的目录里，不使用 npm 的全局目录，也不需要管理员权限"
     ],
     "depends": "nodejs",
-    "url": "https://registry.npmjs.org/@minimax-ai/code/-/code-0.8.7.tgz#/dl.tgz",
-    "hash": "77cb034684fd435151cd9af78bc1c3ab1a1d0be7b8e115d697ac7bd831ffeb5c",
+    "url": "https://registry.npmjs.org/@minimax-ai/code/-/code-0.8.8.tgz#/dl.tgz",
+    "hash": "6f5040c679327aac9a5553e9a51169595de10d9edcf1d0b528c33bcea62b0cdd",
     "extract_dir": "package",
     "installer": {
         "script": [
