@@ -1,12 +1,12 @@
 {
-    "version": "0.7.14",
+    "version": "0.7.15",
     "description": "Desktop GUI for the Pi coding agent with multi-session chat, visual tool approvals and custom themes",
     "homepage": "https://github.com/Jaxton07/percho",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.org/https://github.com/Jaxton07/percho/releases/download/v0.7.14/percho-windows-x64.zip",
-            "hash": "40934ab59d8f7246d41eca1c66f2bc126605b94ff18dce688c3aae8d3ad9a5e9"
+            "url": "https://gh-proxy.org/https://github.com/Jaxton07/percho/releases/download/v0.7.15/percho-windows-x64.zip",
+            "hash": "28f5d0900c495c1423f91c2980a60727dea258019c275b5c5151b608646205d5"
         }
     },
     "bin": "Percho.exe",
