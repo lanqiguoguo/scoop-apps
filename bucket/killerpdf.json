@@ -1,5 +1,5 @@
 {
-    "version": "2.0.0",
+    "version": "2.0.1",
     "description": "PDF editor for field techs — view, annotate, merge, split, edit text, draw, sign, print, flatten, and open password-protected PDFs",
     "homepage": "https://github.com/SteveTheKiller/KillerPDF",
     "license": "GPL-3.0-only",
@@ -12,8 +12,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.org/https://github.com/SteveTheKiller/KillerPDF/releases/download/v2.0.0/KillerPDF.exe",
-            "hash": "6ef11be9e0a5be04e49138ffeb7abfc0fb17dee1d05358ba651e22a60112745b",
+            "url": "https://gh-proxy.org/https://github.com/SteveTheKiller/KillerPDF/releases/download/v2.0.1/KillerPDF.exe",
+            "hash": "ea1c74b1273e264d62de3f3546cd8d288eb6d551f5cc085baa3281286830787e",
             "bin": "KillerPDF.exe"
         }
     },
