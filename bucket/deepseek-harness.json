@@ -1,5 +1,5 @@
 {
-    "version": "0.2.2-rc.5",
+    "version": "0.3.0-rc.5",
     "description": "DeepSeek Harness desktop app: open-source agent harness with a bundled DSH runtime and an external plugin system",
     "homepage": "https://www.deepseek.com/harness/",
     "license": "MIT",
@@ -16,8 +16,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://download.deepseek.com/dsh-desk/bin/win-x64/deepseek-harness-0.2.2-rc.5-win-x64.exe#/dl.7z",
-            "hash": "013e28bc8c714749331308386d814108336851914d243aa6bcfd14de1ab30923"
+            "url": "https://download.deepseek.com/dsh-desk/bin/win-x64/deepseek-harness-0.3.0-rc.5-win-x64.exe#/dl.7z",
+            "hash": "1120cc9f3b0f3e115605cce5405c8786edacf31c406aa578e9baac1e51c0b83e"
         }
     },
     "pre_install": [
