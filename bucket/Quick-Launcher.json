@@ -1,10 +1,10 @@
 {
-    "version": "0.1.10",
+    "version": "0.2.1",
     "description": "A lightweight Windows launcher built with Tauri + Vue 3 + SQLite",
     "homepage": "https://github.com/maqibg/Quick-Launcher",
     "license": "Unknown",
-    "url": "https://gh-proxy.org/https://github.com/maqibg/Quick-Launcher/releases/download/v0.1.10/Quick-Launcher.exe",
-    "hash": "823b5f108d4cf14a7bff10ff0f52b413b0c1fff7df83f2d69840051124716eb5",
+    "url": "https://gh-proxy.org/https://github.com/maqibg/Quick-Launcher/releases/download/v0.2.1/Quick-Launcher.exe",
+    "hash": "2b476018262ff7a9f27417d947854df1013fc72de0e5440189ef10532a32bf30",
     "bin": "Quick-Launcher.exe",
     "shortcuts": [
         [
