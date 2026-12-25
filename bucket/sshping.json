@@ -1,17 +1,17 @@
 {
-    "version": "0.5.4",
+    "version": "0.6.0",
     "description": "SSH-based ping that measures interactive character echo latency and file transfer throughput.",
     "homepage": "https://github.com/TeddyHuang-00/sshping",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.org/https://github.com/TeddyHuang-00/sshping/releases/download/v0.5.4/sshping-x86_64-pc-windows-msvc.zip",
-            "hash": "0bd14fb030ee069572e2be4d20f0cca8115c97b512b691227ebc1e0f796c906a",
+            "url": "https://gh-proxy.org/https://github.com/TeddyHuang-00/sshping/releases/download/v0.6.0/sshping-x86_64-pc-windows-msvc.zip",
+            "hash": "3dc3825db082eb2d7c96516e34d5dfce69cf32b128bd821e3e060158ab8def05",
             "extract_dir": "sshping-x86_64-pc-windows-msvc"
         },
         "arm64": {
-            "url": "https://gh-proxy.org/https://github.com/TeddyHuang-00/sshping/releases/download/v0.5.4/sshping-aarch64-pc-windows-msvc.zip",
-            "hash": "da0b35e79467a71e3655cefee2cf04da109a4d8c3c77a18354ba9ac4bfcd75a3",
+            "url": "https://gh-proxy.org/https://github.com/TeddyHuang-00/sshping/releases/download/v0.6.0/sshping-aarch64-pc-windows-msvc.zip",
+            "hash": "2e2891485eaba711a9ead1a9666a5c001f71f6b7af429e03b3ef6acfb7438d2f",
             "extract_dir": "sshping-aarch64-pc-windows-msvc"
         }
     },
