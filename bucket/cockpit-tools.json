@@ -1,5 +1,5 @@
 {
-    "version": "1.6.9",
+    "version": "1.7.1",
     "description": "通用 AI IDE 账号管理工具",
     "homepage": "https://github.com/jlcodes99/cockpit-tools/",
     "license": "Unknown",
@@ -11,8 +11,8 @@
         "卸载本包会移除该环境变量，persist 中的数据会保留，需要时可手动复制回 %USERPROFILE%\\.antigravity_cockpit\\",
         "升级或卸载前请先退出 Cockpit Tools，避免数据文件被占用"
     ],
-    "url": "https://gh-proxy.org/https://github.com/jlcodes99/cockpit-tools/releases/download/v1.6.9/Cockpit.Tools_1.6.9_x64-setup.exe#/dl.7z",
-    "hash": "506c8dd2ec0382488c513fe9116f5345b77629d4c37d4970c2e0fe8f26687217",
+    "url": "https://gh-proxy.org/https://github.com/jlcodes99/cockpit-tools/releases/download/v1.7.1/Cockpit.Tools_1.7.1_x64-setup.exe#/dl.7z",
+    "hash": "30a31bae3abf4de0368ec986f4abbad24d523976e102e3a9f0df3ae98028fe1c",
     "shortcuts": [
         [
             "cockpit-tools.exe",
