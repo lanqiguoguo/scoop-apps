@@ -1,5 +1,5 @@
 {
-    "version": "1.8.0",
+    "version": "1.8.1",
     "description": "Kimi Code desktop client: Moonshot AI's AI coding agent app with a bundled kimi-code runtime, sharing local configuration with the Kimi Code CLI",
     "homepage": "https://www.kimi.com/code/docs/kimi-code-desktop/getting-started.html",
     "license": "Freeware",
@@ -16,8 +16,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://code.kimi.com/kimi-code/desktop/binaries/1.8.0/KimiCode-1.8.0-win-x64.exe#/dl.7z",
-            "hash": "e5cd12055fd4bd6924d423ba0b8db17ca086878a8bf3ba789fe7298afe232374"
+            "url": "https://code.kimi.com/kimi-code/desktop/binaries/1.8.1/KimiCode-1.8.1-win-x64.exe#/dl.7z",
+            "hash": "a8c5e295eb1c01deeca824b2e870e4b3188bb6132aa5210c510fee35758bbf86"
         }
     },
     "pre_install": [
