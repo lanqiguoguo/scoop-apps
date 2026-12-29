@@ -1,5 +1,5 @@
 {
-    "version": "0.11.0",
+    "version": "0.11.1",
     "description": "The world's first open-source AI-native vector design tool with concurrent Agent Teams. Design-as-Code alternative to Pencil",
     "homepage": "https://github.com/ZSeven-W/openpencil",
     "license": "MIT",
@@ -11,8 +11,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.org/https://github.com/ZSeven-W/openpencil/releases/download/v0.11.0/openpencil-desktop-windows-x86_64.zip",
-            "hash": "c93bd0f7b88f8952ec8a5bbdd5f5a7c9c7cbd0b4dc43a3b1ee9463c8325b2174"
+            "url": "https://gh-proxy.org/https://github.com/ZSeven-W/openpencil/releases/download/v0.11.1/openpencil-desktop-windows-x86_64.zip",
+            "hash": "9f407d786881f1ce27b760b4de03725b5b836130408e3a1f6f601c6d3b212477"
         }
     },
     "bin": [
