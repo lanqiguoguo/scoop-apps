@@ -1,12 +1,12 @@
 {
-    "version": "0.16.0",
+    "version": "0.16.1",
     "description": "Desktop workbench for managing pi and DSH agent sessions in local project directories",
     "homepage": "https://github.com/ayuayue/PiDeck",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.org/https://github.com/ayuayue/PiDeck/releases/download/v0.16.0/PiDeck-0.16.0-win.zip",
-            "hash": "889286f759b600b904bcc571564bcb069aee2c14458b1d6c0bed61ced9656ea5"
+            "url": "https://gh-proxy.org/https://github.com/ayuayue/PiDeck/releases/download/v0.16.1/PiDeck-0.16.1-win.zip",
+            "hash": "605618f3eb150285b5002a90981f2d0212c692f3a75eb3605fe3813b5bb6f1fe"
         }
     },
     "bin": "PiDeck.exe",
