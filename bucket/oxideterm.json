@@ -1,5 +1,5 @@
 {
-    "version": "2.6.0",
+    "version": "2.7.0",
     "description": "Native Rust SSH terminal and DevOps workspace with SFTP, AI, port forwarding and plugins",
     "homepage": "https://github.com/AnalyseDeCircuit/oxideterm",
     "license": "GPL-3.0-only",
@@ -12,8 +12,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.org/https://github.com/AnalyseDeCircuit/oxideterm/releases/download/v2.6.0/OxideTerm_2.6.0_windows_x64-setup.exe#/dl.7z",
-            "hash": "7b5c1b3784c4a8fe7461450e403c66b135b955da463fa148e003d3e27852a443"
+            "url": "https://gh-proxy.org/https://github.com/AnalyseDeCircuit/oxideterm/releases/download/v2.7.0/OxideTerm_2.7.0_windows_x64-setup.exe#/dl.7z",
+            "hash": "358227e4d5398ec3de5a499780a564ab0fa328ae90e9b60ea4af6b3a776981f5"
         }
     },
     "pre_install": "Remove-Item \"$dir\\`$*\", \"$dir\\uninstall.exe\" -Force -Recurse -ErrorAction SilentlyContinue",
