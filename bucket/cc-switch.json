@@ -1,5 +1,5 @@
 {
-    "version": "4.0.67",
+    "version": "4.0.68",
     "description": "A desktop All-in-One assistant tool for Claude Code, Codex & Gemini CLI.",
     "homepage": "https://github.com/farion1231/cc-switch",
     "license": "MIT",
@@ -12,8 +12,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.org/https://github.com/farion1231/cc-switch/releases/download/v4.0.67/CC-Switch-v4.0.67-Windows-Portable.zip",
-            "hash": "e32bc26f957fb1c865ff6ce5ca76b4d9d9c443fbf5505f1705f82af2c614720e"
+            "url": "https://gh-proxy.org/https://github.com/farion1231/cc-switch/releases/download/v4.0.68/CC-Switch-v4.0.68-Windows-Portable.zip",
+            "hash": "39f62044287f9f716a1ca622cf5866cabc0d5f8815873bd909d1ac76b4e96c2f"
         }
     },
     "shortcuts": [
