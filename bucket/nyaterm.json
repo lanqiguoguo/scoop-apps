@@ -1,17 +1,17 @@
 {
-    "version": "2.2.2",
+    "version": "2.2.3",
     "description": "A modern remote terminal workspace built with Tauri, React, and Rust. Consolidates SSH, local shells, Telnet, Serial, SFTP, tunnels, OTP, AI assistance, and encrypted sync in one desktop client.",
     "homepage": "https://github.com/nyakang/nyaterm",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://gh-proxy.org/https://github.com/nyakang/nyaterm/releases/download/v2.2.2/NyaTerm_2.2.2_windows_x64_portable.zip",
-            "hash": "7ccb8c3d23610aadda86a09e9d73a6b56eecc79b9b2cf52d8a355d751e66cfbe",
+            "url": "https://gh-proxy.org/https://github.com/nyakang/nyaterm/releases/download/v2.2.3/NyaTerm_2.2.3_windows_x64_portable.zip",
+            "hash": "d20cc1addaffad03b84cda63ed04e8509a41aa64afce989a3a0f422d402749d1",
             "extract_dir": "NyaTerm-portable"
         },
         "arm64": {
-            "url": "https://gh-proxy.org/https://github.com/nyakang/nyaterm/releases/download/v2.2.2/NyaTerm_2.2.2_windows_arm64_portable.zip",
-            "hash": "50a2fc34cc0dcffbd981f0be3b6c761399e10260425cc0caa7c62442a972cabb",
+            "url": "https://gh-proxy.org/https://github.com/nyakang/nyaterm/releases/download/v2.2.3/NyaTerm_2.2.3_windows_arm64_portable.zip",
+            "hash": "73814bcd1fbaf34db968f608e18476e185d282c0f329147ee4ad17d9ef806381",
             "extract_dir": "NyaTerm-portable"
         }
     },
